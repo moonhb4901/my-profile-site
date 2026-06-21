@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포트폴리오 - 개발자</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.8s ease-out forwards;
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.6s ease-out forwards;
+      opacity: 0;
+    }
+    .fade-in-visible {
+      opacity: 1 !important;
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#1a0f0a',
+            surface: '#2d1810',
+            accent: '#c0522a',
+            'accent-light': '#e06030',
+            muted: '#8b5a4a',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#1a0f0a] text-orange-50">
+  <!-- Navigation Bar -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-end gap-12">
+      <div class="text-2xl font-bold text-orange-400 absolute left-6">Dev.</div>
+      <ul class="hidden md:flex gap-8 items-center">
+        <li><a href="#about" class="hover:text-orange-400 transition-colors">About</a></li>
+        <li><a href="#skills" class="hover:text-orange-400 transition-colors">Skills</a></li>
+        <li><a href="#projects" class="hover:text-orange-400 transition-colors">Projects</a></li>
+        <li><a href="#contact" class="hover:text-orange-400 transition-colors">Contact</a></li>
+      </ul>
+      <button id="mobile-menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#2d1810] border-t border-[#4a2418]">
+      <ul class="flex flex-col gap-4 p-6">
+        <li><a href="#about" class="hover:text-blue-400 transition-colors">About</a></li>
+        <li><a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a></li>
+        <li><a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center pt-20 px-6 bg-[#b84228]">
+    <div class="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+      <div class="animate-fade-up" style="animation-delay: 0s">
+        <h1 class="text-7xl md:text-8xl font-bold mb-6 text-orange-50">
+          홍길동
+        </h1>
+        <p class="text-3xl md:text-4xl text-orange-300 mb-6 animate-fade-up" style="animation-delay: 0.1s">
+          풀스택 개발자
+        </p>
+        <p class="text-lg text-orange-100 mb-10 animate-fade-up" style="animation-delay: 0.2s">
+          웹 애플리케이션 개발에 열정을 가지고 있으며, 사용자 경험을 최우선으로 생각합니다.
+          최신 기술을 학습하고 적용하는 것을 즐깁니다.
+        </p>
+        <div class="flex gap-4 animate-fade-up" style="animation-delay: 0.3s">
+          <a href="#contact" class="px-8 py-3 bg-orange-600 hover:bg-orange-700 rounded-lg font-semibold transition-all transform hover:scale-105 duration-300">
+            연락하기
+          </a>
+          <a href="https://github.com" target="_blank" class="px-8 py-3 border-2 border-orange-300 hover:bg-orange-300 hover:bg-opacity-10 rounded-lg font-semibold transition-all transform hover:scale-105 duration-300">
+            GitHub 보기
+          </a>
+        </div>
+      </div>
+      <div class="flex justify-center animate-fade-up" style="animation-delay: 0.4s">
+        <img src="profile.jpg" alt="홍길동" class="w-80 h-80 rounded-2xl object-cover shadow-2xl shadow-black/50">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-[#2d1810]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center animate-fade-in text-orange-300">About Me</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="animate-fade-in">
+          <h3 class="text-2xl font-bold text-orange-400 mb-4">안녕하세요! 👋</h3>
+          <p class="text-orange-100 mb-4 leading-relaxed">
+            저는 3년 경력의 풀스택 개발자입니다. 프론트엔드의 사용자 인터페이스와 백엔드의 시스템 설계 모두에 관심이 있습니다.
+          </p>
+          <p class="text-orange-100 mb-4 leading-relaxed">
+            문제 해결을 좋아하며, 깔끔한 코드와 효율적인 아키텍처를 추구합니다. 팀과의 협업을 통해 더 나은 결과물을 만드는 것에 보람을 느낍니다.
+          </p>
+          <p class="text-orange-100 leading-relaxed">
+            현재는 React와 Node.js를 주로 사용하여 스타트업과 중소 기업의 웹 서비스 개발에 참여하고 있습니다.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 animate-fade-in">
+          <div class="bg-[#3d2416] p-6 rounded-lg border border-[#5a3820] hover:border-orange-400 transition-colors shadow-lg shadow-black/30">
+            <div class="text-3xl font-bold text-orange-400 mb-2">3+</div>
+            <p class="text-orange-100">Years Experience</p>
+          </div>
+          <div class="bg-[#3d2416] p-6 rounded-lg border border-[#5a3820] hover:border-orange-400 transition-colors shadow-lg shadow-black/30">
+            <div class="text-3xl font-bold text-orange-400 mb-2">15+</div>
+            <p class="text-orange-100">Projects Done</p>
+          </div>
+          <div class="bg-[#3d2416] p-6 rounded-lg border border-[#5a3820] hover:border-orange-400 transition-colors shadow-lg shadow-black/30">
+            <div class="text-3xl font-bold text-orange-400 mb-2">50+</div>
+            <p class="text-orange-100">Happy Clients</p>
+          </div>
+          <div class="bg-[#3d2416] p-6 rounded-lg border border-[#5a3820] hover:border-orange-400 transition-colors shadow-lg shadow-black/30">
+            <div class="text-3xl font-bold text-orange-400 mb-2">100%</div>
+            <p class="text-orange-100">Dedication</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center animate-fade-in text-orange-300">Skills & Technologies</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Frontend -->
+        <div class="animate-fade-in">
+          <h3 class="text-xl font-bold text-orange-400 mb-6">Frontend</h3>
+          <div class="space-y-3">
+            <div class="bg-[#3d2416] px-4 py-3 rounded-lg border border-[#5a3820] hover:border-orange-400 transition-all transform hover:scale-105 cursor-default shadow-lg shadow-black/30">
+              <div class="flex items-center justify-between">
+                <span class="text-orange-50">React</span>
+                <span class="text-orange-400 text-sm">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>TypeScript</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Tailwind CSS</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Next.js</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="animate-fade-in">
+          <h3 class="text-xl font-bold text-orange-400 mb-6">Backend</h3>
+          <div class="space-y-3">
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Node.js</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Python</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>PostgreSQL</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Express.js</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="animate-fade-in">
+          <h3 class="text-xl font-bold text-orange-400 mb-6">Tools & Others</h3>
+          <div class="space-y-3">
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Git & GitHub</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>Docker</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>REST API</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+            <div class="bg-slate-800 px-4 py-3 rounded-lg border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 cursor-default">
+              <div class="flex items-center justify-between">
+                <span>AWS</span>
+                <span class="text-blue-400 text-sm">⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-[#2d1810]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center animate-fade-in text-orange-300">Featured Projects</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <div class="bg-[#3d2416] rounded-lg overflow-hidden border border-[#5a3820] hover:border-orange-400 transition-all transform hover:scale-105 hover:-translate-y-2 duration-300 animate-fade-in shadow-xl shadow-black/50 hover:shadow-2xl hover:shadow-orange-900/50">
+          <div class="bg-gradient-to-r from-blue-500 to-blue-600 h-48"></div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">E-Commerce Platform</h3>
+            <p class="text-orange-200 mb-4">
+              React와 Node.js로 구축한 풀스택 전자상거래 플랫폼. 결제 통합, 사용자 인증, 상품 관리 기능 포함.
+            </p>
+            <div class="flex gap-2 mb-4 flex-wrap">
+              <span class="text-xs bg-orange-600 bg-opacity-20 text-orange-300 px-3 py-1 rounded-full">React</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Node.js</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">PostgreSQL</span>
+            </div>
+            <div class="flex gap-3">
+              <a href="https://github.com" target="_blank" class="flex-1 text-center px-4 py-2 bg-orange-600 hover:bg-orange-700 rounded transition-colors text-sm">
+                GitHub
+              </a>
+              <a href="#" target="_blank" class="flex-1 text-center px-4 py-2 border border-orange-600 hover:bg-orange-600 hover:bg-opacity-10 rounded transition-colors text-sm">
+                Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 duration-300 animate-fade-in" style="animation-delay: 0.1s">
+          <div class="bg-gradient-to-r from-blue-400 to-blue-500 h-48"></div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Task Management App</h3>
+            <p class="text-orange-200 mb-4">
+              팀 협업을 위한 실시간 작업 관리 애플리케이션. 드래그 & 드롭, 댓글, 실시간 알림 기능.
+            </p>
+            <div class="flex gap-2 mb-4 flex-wrap">
+              <span class="text-xs bg-orange-600 bg-opacity-20 text-orange-300 px-3 py-1 rounded-full">React</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Firebase</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Tailwind</span>
+            </div>
+            <div class="flex gap-3">
+              <a href="https://github.com" target="_blank" class="flex-1 text-center px-4 py-2 bg-orange-600 hover:bg-orange-700 rounded transition-colors text-sm">
+                GitHub
+              </a>
+              <a href="#" target="_blank" class="flex-1 text-center px-4 py-2 border border-orange-600 hover:bg-orange-600 hover:bg-opacity-10 rounded transition-colors text-sm">
+                Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-blue-500 transition-all transform hover:scale-105 duration-300 animate-fade-in" style="animation-delay: 0.2s">
+          <div class="bg-gradient-to-r from-blue-600 to-blue-700 h-48"></div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Analytics Dashboard</h3>
+            <p class="text-orange-200 mb-4">
+              데이터 시각화 대시보드. 실시간 통계, 차트, 리포트 생성 기능을 제공합니다.
+            </p>
+            <div class="flex gap-2 mb-4 flex-wrap">
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Next.js</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Chart.js</span>
+              <span class="text-xs bg-blue-500 bg-opacity-20 text-blue-300 px-3 py-1 rounded-full">Python</span>
+            </div>
+            <div class="flex gap-3">
+              <a href="https://github.com" target="_blank" class="flex-1 text-center px-4 py-2 bg-orange-600 hover:bg-orange-700 rounded transition-colors text-sm">
+                GitHub
+              </a>
+              <a href="#" target="_blank" class="flex-1 text-center px-4 py-2 border border-orange-600 hover:bg-orange-600 hover:bg-opacity-10 rounded transition-colors text-sm">
+                Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center animate-fade-in">
+      <h2 class="text-4xl font-bold mb-6 text-orange-300">Get In Touch</h2>
+      <p class="text-orange-200 mb-12">
+        새로운 프로젝트에 관심이 있거나 질문이 있으신가요? 언제든지 연락해주세요!
+      </p>
+
+      <div class="flex flex-col md:flex-row gap-8 justify-center mb-12">
+        <a href="mailto:moonhb4901@gmail.com" class="flex items-center justify-center px-8 py-4 bg-orange-600 hover:bg-orange-700 rounded-lg font-semibold transition-all transform hover:scale-105">
+          📧 Email
+        </a>
+        <a href="https://github.com" target="_blank" class="flex items-center justify-center px-8 py-4 border-2 border-orange-600 hover:bg-orange-600 hover:bg-opacity-10 rounded-lg font-semibold transition-all transform hover:scale-105">
+          🔗 GitHub
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="flex items-center justify-center px-8 py-4 border-2 border-blue-500 hover:bg-blue-500 hover:bg-opacity-10 rounded-lg font-semibold transition-all transform hover:scale-105">
+          💼 LinkedIn
+        </a>
+      </div>
+
+      <div class="bg-[#3d2416] rounded-lg p-8 border border-[#5a3820] shadow-xl shadow-black/50">
+        <p class="text-orange-100 mb-6">
+          또는 아래 폼으로 직접 메시지를 보낼 수 있습니다.
+        </p>
+        <form class="space-y-4">
+          <input
+            type="text"
+            placeholder="이름"
+            class="w-full px-4 py-3 bg-[#4a2418] text-orange-50 rounded-lg border border-[#6a3820] focus:border-orange-400 focus:outline-none transition-colors"
+            required
+          >
+          <input
+            type="email"
+            placeholder="이메일"
+            class="w-full px-4 py-3 bg-slate-700 text-slate-100 rounded-lg border border-slate-600 focus:border-blue-500 focus:outline-none transition-colors"
+            required
+          >
+          <textarea
+            placeholder="메시지"
+            rows="5"
+            class="w-full px-4 py-3 bg-slate-700 text-slate-100 rounded-lg border border-slate-600 focus:border-blue-500 focus:outline-none transition-colors"
+            required
+          ></textarea>
+          <button
+            type="submit"
+            class="w-full px-6 py-3 bg-orange-600 hover:bg-orange-700 rounded-lg font-semibold transition-all transform hover:scale-105"
+          >
+            메시지 보내기
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1a0f0a] border-t border-[#3d2416] py-16 px-6">
+    <div class="max-w-6xl mx-auto text-center text-orange-200">
+      <p>&copy; 2024 홍길동. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-[#1a0f0a]', 'bg-opacity-90', 'backdrop-blur');
+      } else {
+        navbar.classList.remove('bg-[#1a0f0a]', 'bg-opacity-90', 'backdrop-blur');
+      }
+    });
+
+    // Mobile menu toggle
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (href !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+    });
+
+    // IntersectionObserver for fade-in animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-fade-in').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
